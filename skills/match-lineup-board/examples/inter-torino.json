@@ -1,0 +1,58 @@
+{
+  "title": "INTER vs TORINO",
+  "meta": "SAN SIRO · MILAN · 13 DEC 2026 · 15:00 CET / 22:00 UTC+8",
+  "home": {
+    "name": "INTER",
+    "formation": "3-5-2",
+    "kit": {
+      "pattern": "vertical",
+      "primary": "#0068a8",
+      "secondary": "#111111"
+    },
+    "goalkeeper": {
+      "pattern": "solid",
+      "primary": "#d7f45a",
+      "secondary": "#d7f45a"
+    },
+    "players": [
+      { "number": 1, "name": "J. MARTINEZ" },
+      { "number": 28, "name": "PAVARD" },
+      { "number": 6, "name": "STONES" },
+      { "number": 25, "name": "AKANJI" },
+      { "number": 17, "name": "DIOUF" },
+      { "number": 23, "name": "BARELLA" },
+      { "number": 5, "name": "STANKOVIC" },
+      { "number": 8, "name": "SUCIC" },
+      { "number": 32, "name": "DIMARCO" },
+      { "number": 94, "name": "ESPOSITO" },
+      { "number": 10, "name": "LAUTARO" }
+    ]
+  },
+  "away": {
+    "name": "TORINO",
+    "formation": "3-5-2",
+    "kit": {
+      "pattern": "solid",
+      "primary": "#7a1f2b",
+      "secondary": "#ffffff"
+    },
+    "goalkeeper": {
+      "pattern": "solid",
+      "primary": "#f5c400",
+      "secondary": "#f5c400"
+    },
+    "players": [
+      { "number": 20, "name": "PERRI" },
+      { "number": 23, "name": "COCO" },
+      { "number": 44, "name": "ISMAJLI" },
+      { "number": 15, "name": "COMUZZO" },
+      { "number": 2, "name": "PATTERSON" },
+      { "number": 10, "name": "VLASIC" },
+      { "number": 8, "name": "MANDRAGORA" },
+      { "number": 22, "name": "CASADEI" },
+      { "number": 66, "name": "GINEITIS" },
+      { "number": 19, "name": "ADAMS" },
+      { "number": 91, "name": "ZAPATA" }
+    ]
+  }
+}
